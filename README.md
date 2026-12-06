@@ -1,136 +1,156 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Fadwa Ouarchane — Étudiante ingénieure, Data & IA, Vision par ordinateur" width="100%"/>
+<img src="assets/header.svg" alt="Fadwa Ouarchane, étudiante ingénieure, Data et IA, vision par ordinateur" width="100%"/>
 
 <br/>
 
-**Étudiante ingénieure en Informatique & Ingénierie des Données · ENSA Khouribga**
-Vision par ordinateur · Data & IA · Développement Full-Stack
+**Étudiante ingénieure en Informatique et Ingénierie des Données, ENSA Khouribga**
+Vision par ordinateur · Data et IA · Développement Full-Stack
 
 <a href="https://www.linkedin.com/in/fadwa-ouarchane-53aa7828b"><img src="https://img.shields.io/badge/LinkedIn-Fadwa_Ouarchane-6C44D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/fadwa-oua/portfolio"><img src="https://img.shields.io/badge/Portfolio-fadwa--oua%2Fportfolio-9671F6?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/fadwa-oua?tab=repositories"><img src="https://img.shields.io/badge/Repos-voir_tout-4B2E83?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<br/><br/>
+
+<img src="assets/s-apropos.svg" width="100%" alt="À propos"/>
 
 </div>
 
-## 👋 À propos
+Étudiante en cycle ingénieur à l'ENSA Khouribga (Université Sultan Moulay Slimane), je construis des projets de vision par ordinateur, d'analyse de données et de développement web et mobile. J'aime transformer un jeu de données ou une idée en application utilisable, du modèle jusqu'à l'interface.
 
-Étudiante en cycle ingénieur à l'**ENSA Khouribga** (Université Sultan Moulay Slimane), je construis des projets de **vision par ordinateur**, d'**analyse de données** et de **développement web et mobile**. J'aime transformer un jeu de données ou une idée en application utilisable, du modèle jusqu'à l'interface.
+<div align="center"><img src="assets/facts.svg" width="100%" alt="15+ projets, 5 semaines de stage chez OCP, 2 clubs animés"/></div>
 
-| 🚀 **15+** | 🏭 **5 sem.** | 🤝 **2 clubs** |
-|:---:|:---:|:---:|
-| projets réalisés | stage de vision artificielle chez **OCP** | animés : **CODEX** et **JLM** |
+<br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/s-projets.svg" width="100%" alt="Mes projets en 4 portes"/>
 
-## 🚪 Mes projets, organisés en 5 portes
+<br/><br/>
 
-<div align="center"><img src="assets/doors.svg" width="100%" alt="Les 5 portes : Parascolaire, Formations, Data & IA, Web, Apps"/></div>
+<img src="assets/doors.svg" width="100%" alt="Les 4 portes : Formations, Data et IA, Web, Apps"/></div>
 
 <br/>
 
 <details open>
-<summary><b>🚪 Porte 3 · Data & IA</b> — vision par ordinateur, machine learning, analyse de données</summary>
+<summary><b>Porte 1 · Formations et attestations</b></summary>
 <br/>
 
-| Projet | Description | Technologies |
-|---|---|---|
-| [**Détection de risques HSE**](https://github.com/fadwa-oua/yolov8-hse-risk-detection) | POC d'IA temps réel pour détecter comportements et zones à risque en milieu industriel (stage OCP, Béni Idir, 2026) | `Python` `YOLOv8` `HSE` |
-| **Reconnaissance faciale avec masque** | CNN exploitant yeux et front pour identifier une personne masquée. Projet ENSA en équipe de 4, GPU Kaggle | `CNN` `OpenCV` `Deep Learning` |
-| **Olist · e-commerce brésilien** | Fusion de 9 tables, indicateurs business, rapport LaTeX et tableau de bord interactif | `pandas` `seaborn` `Chart.js` |
-| **Entrepôt de données DW_Chausseria** | Modèles en étoile pour deux magasins de chaussures, version étendue | `SQL` `Data Warehouse` |
-| **Article scientifique en ML** | Rédaction collaborative d'un article de Machine Learning | `LaTeX` `Overleaf` |
+**Machine Learning in Python**, 365 Data Science, novembre 2025. Certificat vérifié pour le cours complet de Machine Learning avec Python.
+
+**Git et GitHub**, formation animée au club JLM ENSA Khouribga en octobre 2026, validée par un certificat de participation.
+
+**Les chemins vers l'international**, présentation sur les études à l'étranger : master spécialisé, double diplomation, mobilité et stage PFE.
 
 </details>
 
 <details>
-<summary><b>🚪 Porte 4 · Web</b> — sites et plateformes complètes</summary>
+<summary><b>Porte 2 · Data et IA</b> : vision par ordinateur, machine learning, analyse de données</summary>
 <br/>
 
-| Projet | Description | Technologies |
-|---|---|---|
-| [**Gestion de cantine scolaire**](https://github.com/fadwa-oua/Gestion-cantine-scolaire) | Inscriptions, repas, menus, paiements, stock et rapports nutritionnels, avec espace admin | `Flask` `HTML` `CSS` |
-| [**WhatsNext · orientation**](https://github.com/fadwa-oua/whatsnext-platforme-orientation) | Plateforme pour explorer filières, écoles et métiers | `HTML` `CSS` `JavaScript` |
-| **Plateforme académique intelligente** | Gestion des étudiants et des cours avec assistant intelligent | `PHP` `JavaScript` |
-| **Gestion des étudiants** | API REST et interface moderne | `Django REST` `React` `MySQL` |
+**[Détection de risques HSE avec YOLOv8](https://github.com/fadwa-oua/yolov8-hse-risk-detection)**
+Preuve de concept d'IA temps réel pour détecter les comportements et zones à risque en milieu industriel, réalisée pendant mon stage chez OCP à Béni Idir en 2026. Rapport technique en LaTeX et soutenance devant l'ENSA Khouribga et OCP.
+*Python · YOLOv8 · Vision artificielle · HSE*
+
+**Reconnaissance faciale avec masque**
+Système capable d'identifier une personne dont le bas du visage est caché par un masque, grâce à des CNN qui exploitent les yeux et le front. Projet ENSA en équipe de 4, entraîné sur GPU Kaggle.
+*Python · CNN · OpenCV · Deep Learning*
+
+**Olist, e-commerce brésilien**
+Analyse complète d'un jeu de données e-commerce : fusion de neuf tables, nettoyage, indicateurs business, rapport LaTeX et tableau de bord HTML interactif.
+*Python · pandas · matplotlib · seaborn · Chart.js*
+
+**Entrepôt de données DW_Chausseria**
+Conception d'un entrepôt de données pour deux magasins de chaussures, avec modèles conceptuel et logique en étoile et une version étendue.
+*Modélisation en étoile · Data Warehouse · SQL*
+
+**Article scientifique en Machine Learning**
+Rédaction collaborative sous LaTeX et Overleaf d'un article autour de l'implémentation d'un projet de Machine Learning.
+*LaTeX · Overleaf · Machine Learning*
 
 </details>
 
 <details>
-<summary><b>🚪 Porte 5 · Apps mobiles & bureau</b></summary>
+<summary><b>Porte 3 · Web</b> : sites et plateformes complètes</summary>
 <br/>
 
-| Projet | Description | Technologies |
-|---|---|---|
-| [**Application mobile Flutter**](https://github.com/fadwa-oua/app-mobile) | Application multiplateforme testée sous Android Studio | `Flutter` `Dart` |
-| [**Botola Pro · gestion de données**](https://github.com/fadwa-oua/botolatona-app) | Équipes, matchs et classement avec interface graphique | `Python` |
-| **Gestion de rendez-vous** | Prise de rendez-vous médicaux : Patient, Médecin, Administrateur | `Java` `Swing` |
+**[Gestion de cantine scolaire](https://github.com/fadwa-oua/Gestion-cantine-scolaire)**
+Site de gestion de cantine : inscription des élèves, commandes de repas, menus, paiements, stock et rapports nutritionnels, avec un espace administrateur dédié.
+*Python · Flask · HTML · CSS*
+
+**[WhatsNext, orientation scolaire](https://github.com/fadwa-oua/whatsnext-platforme-orientation)**
+Plateforme qui aide les lycéens et étudiants à explorer les filières, les écoles et les métiers pour choisir leur parcours.
+*HTML · CSS · JavaScript*
+
+**Plateforme académique intelligente**
+Gestion des étudiants et des cours, avec un assistant intelligent qui guide les utilisateurs.
+*PHP · JavaScript · HTML · CSS*
+
+**Gestion des étudiants**
+Système de gestion d'étudiants avec une API REST Django et une interface React moderne.
+*Django REST · React · MySQL*
 
 </details>
 
 <details>
-<summary><b>🚪 Porte 2 · Formations & attestations</b></summary>
+<summary><b>Porte 4 · Applications mobiles et de bureau</b></summary>
 <br/>
 
-- 🎓 **Machine Learning in Python** · 365 Data Science, novembre 2025 (certificat vérifié)
-- 🎓 **Git & GitHub** · formation animée au club JLM ENSA Khouribga, octobre 2026
-- 🌍 **Les chemins vers l'international** · présentation sur les études à l'étranger
+**[Application mobile Flutter](https://github.com/fadwa-oua/app-mobile)**
+Application mobile multiplateforme, développée, déboguée et testée sous Android Studio.
+*Flutter · Dart · Android Studio*
+
+**[Botola Pro, gestion de données](https://github.com/fadwa-oua/botolatona-app)**
+Application Python avec interface graphique pour consulter les équipes, les matchs et le classement de la Botola Pro Inwi.
+*Python · Interface graphique*
+
+**Gestion de rendez-vous**
+Application de bureau de prise de rendez-vous médicaux avec trois espaces : patient, médecin et administrateur.
+*Java · Swing*
 
 </details>
 
-<details>
-<summary><b>🚪 Porte 1 · Parascolaire</b></summary>
 <br/>
 
-- 🧪 **Cheffe de R&D · CODEX ENSAKH** · depuis septembre 2026
-- 📚 **Cheffe de cellule formation · JLM** · depuis septembre 2026
-- 🏆 **Cellule compétition · Dataverse 4.0** · 2025
-- 🎨 **Cellule design · Rotaract** · 2024
-
-</details>
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
-
-## 🛠️ Stack technique
+<div align="center"><img src="assets/s-stack.svg" width="100%" alt="Stack technique"/></div>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" title="Python" alt="Python"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="44" title="Java" alt="Java"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" title="JavaScript" alt="JavaScript"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="44" title="PHP" alt="PHP"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="44" title="MATLAB" alt="MATLAB"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" title="HTML5" alt="HTML5"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" title="CSS3" alt="CSS3"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" title="React" alt="React"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="44" title="Flask" alt="Flask"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="44" title="Django" alt="Django"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="44" title="Flutter" alt="Flutter"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="44" title="Dart" alt="Dart"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" alt="python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="44" alt="java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" alt="javascript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="44" alt="php"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="44" alt="matlab"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" alt="html5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" alt="css3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" alt="react"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="44" alt="flask"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="44" alt="django"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="44" alt="flutter"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="44" alt="dart"/>
   <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="44" title="OpenCV" alt="OpenCV"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="44" title="NumPy" alt="NumPy"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" title="Pandas" alt="Pandas"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="44" title="Matplotlib" alt="Matplotlib"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" title="Git" alt="Git"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="44" title="LaTeX" alt="LaTeX"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="44" alt="opencv"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="44" alt="numpy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" alt="pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="44" alt="matplotlib"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" alt="git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="44" alt="latex"/>
 </p>
 
-<p align="center"><sub><b>Aussi :</b> YOLOv8 · CNN · Deep Learning · SQL · Data Warehouse</sub></p>
+<p align="center"><sub>Aussi : YOLOv8 · CNN · Deep Learning · SQL · Data Warehouse</sub></p>
 
-## 🧭 Parcours
+<div align="center"><img src="assets/s-parcours.svg" width="100%" alt="Parcours"/></div>
 
-| Période | Étape |
-|---|---|
-| **Sept. 2026 → aujourd'hui** | Cheffe R&D de **CODEX ENSAKH** et cheffe de cellule formation de **JLM** |
-| **Juin – Juil. 2026** | Stage de vision artificielle HSE chez **OCP**, site de séchage de Béni Idir |
-| **Août – Sept. 2025** | Opératrice de saisie · Oren Engineering, Casablanca |
-| **2025 → présent** | Cycle ingénieur **Informatique & Ingénierie des Données** · ENSA Khouribga |
-| **2023** | Entrée à l'**ENSA Khouribga** (classe préparatoire intégrée) |
+<br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/>
+**Septembre 2026 à aujourd'hui.** Cheffe R&D de CODEX ENSAKH et cheffe de la cellule formation de JLM, à l'ENSA Khouribga.
 
-<sub>💜 Merci de votre visite · ouverte aux stages, collaborations et projets Data & IA</sub>
+**Juin à juillet 2026.** Stage de vision artificielle HSE chez OCP, sur le site de séchage de Béni Idir.
 
-</div>
+**Août à septembre 2025.** Opératrice de saisie chez Oren Engineering, à Casablanca.
+
+**2025 à aujourd'hui.** Cycle ingénieur Informatique et Ingénierie des Données, ENSA Khouribga.
+
+**2023.** Entrée à l'ENSA Khouribga, en classe préparatoire intégrée.
+
+<br/>
+
+<div align="center"><sub>Ouverte aux stages, collaborations et projets Data et IA.</sub></div>
