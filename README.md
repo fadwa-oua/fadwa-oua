@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.gif" alt="Fadwa Ouarchane, étudiante ingénieure, Data et IA, vision par ordinateur" width="100%"/>
+<a href="https://fadwa-oua.github.io/portfolio/"><img src="assets/header.gif" alt="Fadwa Ouarchane, étudiante ingénieure, Data et IA, vision par ordinateur" width="100%"/></a>
 
 <br/>
 
@@ -8,7 +8,7 @@
 Vision par ordinateur · Data et IA · Développement Full-Stack
 
 <a href="https://www.linkedin.com/in/fadwa-ouarchane-53aa7828b"><img src="https://img.shields.io/badge/LinkedIn-Fadwa_Ouarchane-6C44D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/fadwa-oua/portfolio"><img src="https://img.shields.io/badge/Portfolio-fadwa--oua%2Fportfolio-9671F6?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
+<a href="https://fadwa-oua.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-voir_le_site-9671F6?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/fadwa-oua?tab=repositories"><img src="https://img.shields.io/badge/Repos-voir_tout-4B2E83?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
 <br/><br/>
